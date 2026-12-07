@@ -1,0 +1,14 @@
+{
+  "k": 2.0,
+  "e_bound_ha": null,
+  "delta_basis_ha": null,
+  "delta_source": "singlek: 无同帧认证界（金刚石 k 帧没登记 KCCSD/δ）；δ=0.009258460718 仅登记、G6-a 不适用",
+  "tail_window": 200,
+  "n_nonfinite": 0,
+  "口径": "train 尾段（非独立评估）⇒ 判 PASS 也只到『未见违背』",
+  "frac_finite_tail": 1.0,
+  "mean": -76.19829669952392,
+  "se_blk": 0.007137391692384451,
+  "n_blocks": 8,
+  "verdict": "INCONCLUSIVE"
+}

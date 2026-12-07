@@ -1,0 +1,2 @@
+# Reference calculation dependency.
+pyscf==2.11.0

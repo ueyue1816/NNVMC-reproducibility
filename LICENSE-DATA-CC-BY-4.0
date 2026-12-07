@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This data license applies to the research-data files in data/raw-trajectories/,
+data/metadata/, data/figure-source/, and data/manifest.csv. It does not license
+software, reference or analysis scripts, manuscript text, templates, fonts, or
+other third-party material.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+When sharing or adapting these data, credit Xinwei Gao, Tianle Zhang, Jirui Lv,
+and Wei Hu, identify the reproducibility companion and the version you used,
+link to the license, and indicate any changes. The raw trajectories preserve
+their original bytes; the accompanying run metadata is a sanitized subset.

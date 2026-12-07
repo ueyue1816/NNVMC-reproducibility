@@ -1,0 +1,114 @@
+{
+  "mode": "train",
+  "code": {
+    "imported_from": "<internal-location-redacted>",
+    "root": "<internal-location-redacted>",
+    "root_realpath": "<internal-location-redacted>",
+    "spelling_is_symlink_alias": false,
+    "versions": {
+      "python": "3.10.19",
+      "jax": "0.5.3",
+      "pyscf": "2.11.0",
+      "numpy": "2.2.6"
+    },
+    "files": {
+      "pyqmc/pbc/ewald.py": "a0a256744706",
+      "pyqmc/train/folx_vmc.py": "02024adb83a1",
+      "pyqmc/wf/jax/gto.py": "cbe004f4f1c3"
+    },
+    "git_rev": "",
+    "git_dirty_raw": false
+  },
+  "v3": {
+    "模板": "v3",
+    "体系": "diamond-ae",
+    "认证口径": "认证界属 Γ 帧（2026-09-27 裁定登记）：KRHF −74.89545162423492、KCCSD −75.19517167585009、δ 9.258460718 mHa＝KCCSD−KCCSD(T) 同帧缺口；八 k 帧那套（−75.58130431386843 ／ −75.90565471982136）一字未动，且两帧之间不许相减",
+    "state_policy": "per_k",
+    "k_schedule": "random",
+    "adam_per_k": false,
+    "机制旋钮": {},
+    "导入闸": {
+      "pyqmc": "<internal-location-redacted>",
+      "folx_vmc_sha12": "02024adb83a1"
+    }
+  },
+  "job": "76520",
+  "node": "<compute-node-redacted>",
+  "script_sha12": "2dc4f5f5ce9a",
+  "config": {
+    "ATOMS": [
+      [
+        "C",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        "C",
+        [
+          1.6851632715,
+          1.6851632715,
+          1.6851632715
+        ]
+      ]
+    ],
+    "BASIS_NAME": "cc-pvdz",
+    "USE_ECP": false,
+    "N_ITER": 7800,
+    "NCONF": 512,
+    "MCMC_STEPS": 10,
+    "LR": 0.003,
+    "TSTEP": 0.3,
+    "RNG_SEED": 113,
+    "FREEZE": [
+      "det"
+    ],
+    "FREEZE_STAGED": [],
+    "FREEZE_STEPS": 1000,
+    "GRAD_CLIP": 1.0,
+    "USE_TWIST_AVERAGE": false,
+    "USE_CUSP": true,
+    "R_CUSP_SCALE": 1.0,
+    "PAIR_FEAT": "smooth_periodic_nodist",
+    "PAIR_FEAT_KWARG_PASSED": true,
+    "det_audit": null,
+    "E_BOUND_HA": -75.19517167585009,
+    "DELTA_BASIS_HA": 0.009258460718,
+    "DELTA_SOURCE": "diamond-ae:gamma: δ=max(0,E_KCCSD−E_KCCSD(T))=9.258460718 mHa 同帧作差（仪器自检：kccsd_t_rhf 与 kccsd_t_rhf_slow 两路差 1.7e-12 µHa；δ 只进统计下界的合成项，绝不并进 50 mHa 那条越界线）",
+    "G6_K": 2.0,
+    "G6_TAIL": 200,
+    "P3": {
+      "UNFREEZE_WARMUP_STEPS": 0,
+      "REVERT_WINDOW": 20,
+      "SAVE_PARAMS": "params_final.npz",
+      "save_params_resolved": "<internal-location-redacted>",
+      "branch": "single-k",
+      "kwargs": {
+        "unfreeze_warmup_steps": 0,
+        "revert_window": 20,
+        "save_params": "<internal-location-redacted>"
+      }
+    }
+  },
+  "gate": {
+    "k": 2.0,
+    "e_bound_ha": -75.19517167585009,
+    "delta_basis_ha": 0.009258460718,
+    "delta_source": "diamond-ae:gamma: δ=max(0,E_KCCSD−E_KCCSD(T))=9.258460718 mHa 同帧作差（仪器自检：kccsd_t_rhf 与 kccsd_t_rhf_slow 两路差 1.7e-12 µHa；δ 只进统计下界的合成项，绝不并进 50 mHa 那条越界线）",
+    "tail_window": 200,
+    "n_nonfinite": 0,
+    "口径": "train 尾段（非独立评估）⇒ 判 PASS 也只到『未见违背』",
+    "frac_finite_tail": 1.0,
+    "mean": -75.22468658447265,
+    "se_blk": 0.012304082425669296,
+    "n_blocks": 8,
+    "lower": -75.193889861322,
+    "margin_mHa": 1.2818145280846238,
+    "verdict": "PASS"
+  },
+  "e_final": -75.2080430984497,
+  "e_err_naive": 0.012861076323481206,
+  "n_nonfinite": 0
+}

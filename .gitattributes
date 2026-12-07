@@ -1,0 +1,2 @@
+# Preserve audited bytes in Git and on all checkouts; never rewrite CSV newlines.
+* -text

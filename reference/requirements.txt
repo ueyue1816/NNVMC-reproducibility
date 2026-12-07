@@ -1,0 +1,2 @@
+# PySCF supplies NumPy, SciPy and h5py as dependencies.
+pyscf==2.11.0

@@ -1,0 +1,19 @@
+{
+  "slot": "k011",
+  "k_frac": [
+    0.0,
+    0.5,
+    0.5
+  ],
+  "n_kpts": 1,
+  "tree": "<internal-location-redacted>",
+  "pyqmc_import": "<internal-location-redacted>",
+  "n_iter": 7800,
+  "nconf": 512,
+  "seed": 7,
+  "lr": 0.003,
+  "inst_sha12": "fb5e062dcd9a",
+  "inst_sha12_节点实测": "fb5e062dcd9a",
+  "驱动": "run_k1_singlek_clip.sh",
+  "批次标签": "bfclipsigmal2_g2"
+}

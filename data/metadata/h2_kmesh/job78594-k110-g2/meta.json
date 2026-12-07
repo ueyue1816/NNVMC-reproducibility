@@ -1,0 +1,97 @@
+{
+  "mode": "train",
+  "code": {
+    "imported_from": "<internal-location-redacted>",
+    "root": "<internal-location-redacted>",
+    "root_realpath": "<internal-location-redacted>",
+    "spelling_is_symlink_alias": false,
+    "versions": {
+      "python": "3.10.19",
+      "jax": "0.5.3",
+      "pyscf": "2.11.0",
+      "numpy": "2.2.6"
+    },
+    "files": {
+      "pyqmc/pbc/ewald.py": "a0a256744706",
+      "pyqmc/train/folx_vmc.py": "5e4b20d7cb01",
+      "pyqmc/wf/jax/gto.py": "cbe004f4f1c3"
+    },
+    "git_rev": "",
+    "git_dirty_raw": false
+  },
+  "job": "78594",
+  "node": "<compute-node-redacted>",
+  "script_sha12": "43dc94443f68",
+  "config": {
+    "ATOMS": [
+      [
+        "H",
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        "H",
+        [
+          0.0,
+          0.0,
+          1.4
+        ]
+      ]
+    ],
+    "BASIS_NAME": "cc-pvdz",
+    "USE_ECP": false,
+    "N_ITER": 7800,
+    "NCONF": 512,
+    "MCMC_STEPS": 10,
+    "LR": 0.003,
+    "TSTEP": 0.3,
+    "TSTEP_MAX": 0.9,
+    "SIGMA_MAX": 2.0,
+    "UPDATE_NORM_CLIP": 0.1,
+    "RNG_SEED": 7,
+    "FREEZE": [
+      "det",
+      "jastrow"
+    ],
+    "FREEZE_STAGED": [],
+    "FREEZE_STEPS": 1000,
+    "GRAD_CLIP": 1.0,
+    "USE_TWIST_AVERAGE": true,
+    "det_audit": "audit",
+    "E_BOUND_HA": -1.19241149,
+    "DELTA_BASIS_HA": 0.0004,
+    "DELTA_SOURCE": "env",
+    "G6_K": 2.0,
+    "G6_TAIL": 200,
+    "P3": {
+      "UNFREEZE_WARMUP_STEPS": 0,
+      "REVERT_WINDOW": 20,
+      "SAVE_PARAMS": null,
+      "save_params_resolved": null,
+      "branch": "multi-k",
+      "kwargs": {}
+    }
+  },
+  "gate": {
+    "k": 2.0,
+    "e_bound_ha": -1.19241149,
+    "delta_basis_ha": 0.0004,
+    "delta_source": "env",
+    "tail_window": 200,
+    "n_nonfinite": 0,
+    "口径": "train 尾段（非独立评估）⇒ 判 PASS 也只到『未见违背』",
+    "frac_finite_tail": 1.0,
+    "mean": -1.1818861842155457,
+    "se_blk": 0.0012366637021110566,
+    "n_blocks": 8,
+    "lower": -1.1792866941793123,
+    "margin_mHa": 13.124795820687707,
+    "verdict": "PASS"
+  },
+  "e_final": -1.18269185423851,
+  "e_err_naive": 0.002430527093447084,
+  "n_nonfinite": 0
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "basis": "cc-pvdz",
+    "discard": 0.1,
+    "nao": 14,
+    "nmo": 14,
+    "nmo_full": 14,
+    "e_hf": -1.164680285039549,
+    "e_fci": -0.856372617068759,
+    "bound": -1.1976890337179418,
+    "delta": -0.35466218493496005,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 1.082711935043335
+  },
+  {
+    "basis": "cc-pvtz",
+    "discard": 0.1,
+    "nao": 34,
+    "nmo": 34,
+    "nmo_full": 34,
+    "e_hf": -1.1666775494660708,
+    "e_fci": -0.8616801242747594,
+    "bound": -1.2029965409233792,
+    "delta": -0.35466218493439705,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 0.8502280712127686
+  },
+  {
+    "basis": "aug-cc-pvtz",
+    "discard": 0.1,
+    "nao": 52,
+    "nmo": 52,
+    "nmo_full": 52,
+    "e_hf": -1.166695027798381,
+    "e_fci": -0.8617852666425023,
+    "bound": -1.2031016832917805,
+    "delta": -0.3546621849350555,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 3.1005706787109375
+  },
+  {
+    "basis": "cc-pvdz",
+    "discard": null,
+    "nao": 14,
+    "nmo": 14,
+    "nmo_full": 14,
+    "e_hf": -1.164680285039549,
+    "e_fci": -0.8563726170687592,
+    "bound": -1.1976890337179418,
+    "delta": -0.35466218493495993,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 0.5907366275787354
+  },
+  {
+    "basis": "cc-pvtz",
+    "discard": null,
+    "nao": 34,
+    "nmo": 34,
+    "nmo_full": 34,
+    "e_hf": -1.1666775494660686,
+    "e_fci": -0.8616801242747587,
+    "bound": -1.2029965409233772,
+    "delta": -0.35466218493439583,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 1.3926351070404053
+  },
+  {
+    "basis": "aug-cc-pvtz",
+    "discard": null,
+    "nao": 54,
+    "nmo": 54,
+    "nmo_full": 54,
+    "e_hf": -1.166701814175445,
+    "e_fci": -0.8617957986687181,
+    "bound": -1.2031122153179816,
+    "delta": -0.35466218493504087,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 0,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 8.196316719055176
+  },
+  {
+    "basis": "cc-pvqz",
+    "discard": null,
+    "nao": 74,
+    "nmo": 72,
+    "nmo_full": 72,
+    "e_hf": -1.1670313273196213,
+    "e_fci": -0.8623502891476917,
+    "bound": -1.2036667057962729,
+    "delta": -0.3546621849343585,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 2,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": true
+    },
+    "ok": true,
+    "secs": 22.366199731826782
+  },
+  {
+    "basis": "aug-cc-pvqz",
+    "discard": null,
+    "nao": 114,
+    "nmo": 72,
+    "nmo_full": 112,
+    "e_hf": -1.1670477311609684,
+    "e_fci": -0.8610749906841456,
+    "bound": -1.2023914073334416,
+    "delta": -0.3546621849350735,
+    "closure": 0.0,
+    "gates": {
+      "A1_剔除病态轨道": 2,
+      "A2_FCI收敛": true,
+      "A3_变分E_FCI<=E_HF": true,
+      "A3b_物理保险丝": true,
+      "A4_常数闭合<1e-10": true,
+      "A5_无MO截断": false
+    },
+    "ok": true,
+    "secs": 26.479276418685913
+  }
+]

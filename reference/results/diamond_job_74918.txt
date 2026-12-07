@@ -1,0 +1,6 @@
+Archived Slurm accounting records, excerpted for job 74918 (not a live query).
+JobID|JobName|State|ExitCode|Elapsed|NodeList|Start|End
+74918|DmdDeltaProbe|COMPLETED|0:0|00:03:37|<compute-node-redacted>|2026-09-27T04:11:15|2026-09-27T04:14:52
+
+JobID|JobName|State|ExitCode|NodeList|WorkDir|StdOut|StdErr
+74918|DmdDeltaProbe|COMPLETED|0:0|<compute-node-redacted>|<internal-location-redacted>|<internal-location-redacted>|<internal-location-redacted>

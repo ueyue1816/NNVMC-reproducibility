@@ -1,0 +1,21 @@
+探针件钉过：475bd8f150fc
+72ffa6c244b417d2b  <internal-location-redacted>
+42ec0a454d5a2653e  <internal-location-redacted>
+[    0.0s] pyscf 2.11.0 @ <internal-location-redacted>
+[    0.0s] cell：nao=46 nelec=12 k=1 个
+[    3.2s] KRHF = -74.8954516242 哈（收敛 True，60 轮上限，墙钟 3 秒）
+[   41.6s] KRCCSD 相关能 = -0.2997200516 哈 ⇒ 总 -75.1951716759 哈（八 k 登记值差 710.483 毫哈）墙钟 38 秒
+[   41.6s] 自检②：不适用（Γ 单 k 口径，登记界是八 k 平均 ⇒ 只报差值不作通过判定）
+[   41.7s] KRCCSD 里与积分/eris 有关的名字：['ao2mo', 'eris']
+[   42.5s] eris 造出来了：mycc.ao2mo()
+<internal-location-redacted>:293: ComplexWarning: Casting complex values to real discards the imaginary part
+<internal-location-redacted>:294: ComplexWarning: Casting complex values to real discards the imaginary part
+CCSD(T) correction per cell = -0.00925846071773474
+CCSD(T) correction per cell (imag) = 0
+[   79.9s] (T) 快路修正 = -0.0092584607 哈 ⇒ KCCSD(T) = -75.2044301366 哈（墙钟 37 秒）
+CCSD(T) correction per cell = -0.00925846071773474
+CCSD(T) correction per cell (imag) = 0
+[  214.7s] 自检①两实现一致：绿（≤1 微哈）
+[  214.7s] δ（本口径，未换算到八 k）＝ max(0, 9.2585) 毫哈；(T) 修正为正 ⇒ 符号反常＝False
+[  214.7s] 写 delta_probe.json
+δ 预检结束：退码 0；产物 <internal-location-redacted>

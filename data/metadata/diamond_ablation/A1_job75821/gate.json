@@ -1,0 +1,16 @@
+{
+  "k": 2.0,
+  "e_bound_ha": -75.19517167585009,
+  "delta_basis_ha": 0.009258460718,
+  "delta_source": "diamond-ae:gamma: δ=max(0,E_KCCSD−E_KCCSD(T))=9.258460718 mHa 同帧作差（仪器自检：kccsd_t_rhf 与 kccsd_t_rhf_slow 两路差 1.7e-12 µHa；δ 只进统计下界的合成项，绝不并进 50 mHa 那条越界线）",
+  "tail_window": 200,
+  "n_nonfinite": 0,
+  "口径": "train 尾段（非独立评估）⇒ 判 PASS 也只到『未见违背』",
+  "frac_finite_tail": 1.0,
+  "mean": -74.90787231445313,
+  "se_blk": 0.024640226543366627,
+  "n_blocks": 8,
+  "lower": -74.85522785191526,
+  "margin_mHa": 339.94382393483136,
+  "verdict": "PASS"
+}

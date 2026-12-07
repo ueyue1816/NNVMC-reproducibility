@@ -1,0 +1,16 @@
+{
+  "k": 2.0,
+  "e_bound_ha": -1.19241149,
+  "delta_basis_ha": 0.0004,
+  "delta_source": "env",
+  "tail_window": 200,
+  "n_nonfinite": 0,
+  "口径": "train 尾段（非独立评估）⇒ 判 PASS 也只到『未见违背』",
+  "frac_finite_tail": 1.0,
+  "mean": -1.1744875317811967,
+  "se_blk": 0.001201781154531205,
+  "n_blocks": 8,
+  "lower": -1.1719543298994775,
+  "margin_mHa": 20.457160100522565,
+  "verdict": "PASS"
+}

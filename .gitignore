@@ -1,0 +1,17 @@
+/.venv*/
+/runs/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.asv/
+.ipynb_checkpoints/
+*.egg-info/
+**/build/
+**/dist/
+*.env
+*.sbatch
+*.chk
+*.h5
+*.hdf5
+*.npy
+*.npz
