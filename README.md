@@ -2,7 +2,7 @@
 
 This companion contains a dated PyQMC-derived software snapshot, two PySCF reference scripts, 31 byte-preserved variational Monte Carlo (VMC) trajectory tables, selected run metadata, and two processed diagnostic tables.
 
-**Status: local candidate for author review.** No public URL, release, DOI, or reviewed manuscript revision is asserted by this snapshot. The full historical training code and environment are not included. The bilingual manuscript, third-party LaTeX styles, figure images, and historical plotting scripts are not part of this candidate; see [EXCLUDED.md](EXCLUDED.md).
+This release contains the materials listed below; it does not claim that the full historical training code or environment is included. The bilingual manuscript, third-party LaTeX styles, figure images, and historical plotting scripts are not part of this release; see [EXCLUDED.md](EXCLUDED.md). The repository URL, fixed tag, and manuscript availability statements are authoritative only after the maintainer has verified the remote commit and tag.
 
 ## Start here
 

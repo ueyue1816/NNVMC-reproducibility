@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you reuse these materials, cite this reproducibility companion and the associated manuscript when a bibliographic record is available. Credit PyQMC and PySCF separately where applicable."
 title: "Reproducibility materials for Cost-Effective Hybrid Hartree-Fock and Neural Network Wavefunctions for Periodic Quantum Monte Carlo"
 type: software
-version: "pre-release-20261207"
+version: "1.0.0"
 authors:
   - family-names: Gao
     given-names: Xinwei
@@ -24,6 +24,6 @@ keywords:
   - PySCF
 abstract: >-
   Reproducibility companion for a study of hybrid Hartree-Fock and neural-network
-  wavefunctions for periodic quantum Monte Carlo. The candidate contains a dated
+  wavefunctions for periodic quantum Monte Carlo. The release contains a dated
   software snapshot, PySCF reference scripts, 31 preserved trajectory tables,
   sanitized metadata, and selected processed diagnostic data.
