@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you reuse these materials, cite this reproducibility companion and the associated manuscript when a bibliographic record is available. Credit PyQMC and PySCF separately where applicable."
+message: "If you reuse these materials, cite this reproducibility companion and the associated manuscript when a bibliographic record is available. The software tree is an NN-VMC extension snapshot derived from the third-party PyQMC package (MIT, upstream credits retained) and keeps the name pyqmc; credit PyQMC and PySCF separately where applicable."
 title: "Reproducibility materials for Cost-Effective Hybrid Hartree-Fock and Neural Network Wavefunctions for Periodic Quantum Monte Carlo"
 type: software
-version: "1.0.0"
+version: "1.0.1"
+repository-code: "https://github.com/ueyue1816/NNVMC-reproducibility"
 authors:
   - family-names: Gao
     given-names: Xinwei
